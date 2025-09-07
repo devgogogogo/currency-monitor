@@ -1,3 +1,3 @@
 #!/bin/sh
-
-exec java ${JAVA_OPTS} -jar /app.jar ${@}
+set -e
+exec java $JAVA_OPTS -jar /app.jar "$@"

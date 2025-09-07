@@ -1,1 +1,7 @@
-spring.application.name=currency-monitor
+spring.application.name: currency-monitor
+server:
+  port: 9999
+
+kexim:
+  api-uri: https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON?data=AP01&authkey=
+  auth-key: 3sMvoIaYqWE17iCw8v0fy2IxB7LemZaK
